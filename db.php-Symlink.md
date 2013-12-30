@@ -8,8 +8,8 @@ Linux / OS X:
 
 `ln -s /path/to/wordpress/wp-content/plugins/query-monitor/wp-content/db.php /path/to/wordpress/wp-content/db.php`
 
-Windows:
+Windows (requires administrator privileges):
 
-`mklink C:\path\to\wordpress\wp-content\plugins\query-monitor\wp-content\db.php C:\path\to\wordpress\wp-content\db.php`
+`mklink C:\path\to\wordpress\wp-content\db.php C:\path\to\wordpress\wp-content\plugins\query-monitor\wp-content\db.php`
 
 Alternatively, you can relax the file permissions on the `WP_CONTENT_DIR` directory and then de-activate and re-activate the plugin and it'll attempt to create the symlink again.
