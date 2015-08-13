@@ -20,6 +20,10 @@ Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugi
 
    Adds bbPress & BuddyPress functions to the Conditionals panel.
 
+ * [Query Monitor: Checking Variable](https://wordpress.org/plugins/query-monitor-extension-checking-variables/)
+
+   Check the value of variables in your code. Outputs to Query Monitor or to the browser console.
+
 ## Missing any?
 
 Do you know of any other plugins that extend Query Monitor? [Let me know](https://johnblackbourn.com/about) and I'll add them here.
