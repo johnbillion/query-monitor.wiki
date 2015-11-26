@@ -24,6 +24,10 @@ Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugi
 
    Check the value of variables in your code. Outputs to Query Monitor or to the browser console.
 
+ * [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
+
+   This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
+
 ## Missing any?
 
 Do you know of any other plugins that extend Query Monitor? [Let me know](https://johnblackbourn.com/about) and I'll add them here.
