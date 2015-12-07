@@ -1,8 +1,8 @@
-## Debug Bar plugins
-
-Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugins/debug-bar/) add-on plugins. You can deactivate the core Debug Bar plugin, and Query Monitor will take over the display of any add-ons you have installed.
-
 ## Third-party plugins that extend Query Monitor
+
+ * Debug Bar plugins
+
+   Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugins/debug-bar/) add-on plugins. You can deactivate the core Debug Bar plugin, and Query Monitor will take over the display of any add-ons you have installed.
 
  * [Query Monitor Extend](https://github.com/crstauf/query-monitor-extend)
 
