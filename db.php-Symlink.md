@@ -13,3 +13,8 @@ Windows (requires administrator privileges):
 `mklink C:\path\to\wordpress\wp-content\db.php C:\path\to\wordpress\wp-content\plugins\query-monitor\wp-content\db.php`
 
 Alternatively, you can relax the file permissions on the `WP_CONTENT_DIR` directory and then de-activate and re-activate the plugin and it'll attempt to create the symlink again.
+
+**Note**
+db.php symlink will sometimes conflict with other plugins (w3 total-cache notably) using also a db.php file. **There is nothing that can be done at this time**, it is a Wordpress limitation. the file *must be called** db.php and placed in wp-content, and only one can exists there.
+
+Query monitor is usable without db.php
