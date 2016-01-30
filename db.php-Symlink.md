@@ -16,6 +16,4 @@ Alternatively, you can relax the file permissions on the `WP_CONTENT_DIR` direct
 
 **Note**
 
-db.php symlink will sometimes conflict with other plugins (w3 total-cache notably) using also a db.php file. **There is nothing that can be done at this time**, it is a Wordpress limitation. the file *must be called** db.php and placed in wp-content, and only one can exists there.
-
-Query monitor is usable without db.php
+db.php symlink will sometimes conflict with other plugins (notably W3 Total Cache) using also a db.php file. **There is nothing that can be done at this time**. This a WordPress limitation due to the fact that the file must be called `db.php` and placed in `wp-content`, and only one can exist there.
