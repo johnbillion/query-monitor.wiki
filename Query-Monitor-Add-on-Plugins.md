@@ -1,32 +1,47 @@
 ## Third-party plugins that extend Query Monitor
 
- * Debug Bar plugins
+### Debug Bar Add-ons
 
-   Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugins/debug-bar/) add-on plugins. You can deactivate the core Debug Bar plugin, and Query Monitor will take over the display of any add-ons you have installed.
+Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugins/debug-bar/) add-on plugins. You can deactivate the core Debug Bar plugin, and Query Monitor will take over the display of any add-ons you have installed. There are add-on plugins available for:
 
- * [Query Monitor Extend](https://github.com/crstauf/query-monitor-extend)
+* [Cache Lookup](https://wordpress.org/plugins/debug-bar-cache-lookup/)
+* [Constants](https://wordpress.org/plugins/debug-bar-constants/)
+* [Cron](https://wordpress.org/plugins/debug-bar-cron/)
+* [ElasticPress](https://wordpress.org/plugins/debug-bar-elasticpress/)
+* [Media](https://wordpress.org/plugins/debug-media/)
+* [Post Meta](https://wordpress.org/plugins/tdd-debug-bar-post-meta/)
+* [Post Types](https://wordpress.org/plugins/debug-bar-post-types/)
+* [Roles and Capabilities](https://wordpress.org/plugins/debug-bar-roles-and-capabilities/)
+* [Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/)
+* [Superglobals](https://wordpress.org/plugins/debug-bar-super-globals/)
+* [Taxonomies](https://wordpress.org/plugins/debug-bar-taxonomies/)
+* [Widgets](https://wordpress.org/plugins/debug-bar-widgets/)
+* [WooCommerce](https://wordpress.org/plugins/woocommerce-debug-bar/)
+* [Debug Bar Extender](https://wordpress.org/plugins/debug-bar-extender/)
 
-   Lists conditionals for WooCommerce, plus many core constants and paths.
+### [Query Monitor Extend](https://github.com/crstauf/query-monitor-extend)
 
- * [Query Monitor: Included Files](https://github.com/khromov/wp-query-monitor-included-files)
+Lists conditionals for WooCommerce, plus many core constants and paths.
 
-   Shows the included files for each page load, along with their component and file size.
+### [Query Monitor: Included Files](https://github.com/khromov/wp-query-monitor-included-files)
 
- * [Query Monitor: Sage Template](https://github.com/khromov/wp-query-monitor-sage-template)
+Shows the included files for each page load, along with their component and file size.
 
-   Shows the active [Sage](https://roots.io/sage/) template in use.
+### [Query Monitor: Sage Template](https://github.com/khromov/wp-query-monitor-sage-template)
 
- * [Query Monitor bbPress & BuddyPress Conditionals](https://wordpress.org/plugins/query-monitor-bbpress-buddypress-conditionals/)
+Shows the active [Sage](https://roots.io/sage/) template in use.
 
-   Adds bbPress & BuddyPress functions to the Conditionals panel.
+### [Query Monitor bbPress & BuddyPress Conditionals](https://wordpress.org/plugins/query-monitor-bbpress-buddypress-conditionals/)
 
- * [Query Monitor: Checking Variable](https://wordpress.org/plugins/query-monitor-extension-checking-variables/)
+Adds bbPress & BuddyPress functions to the Conditionals panel.
 
-   Check the value of variables in your code. Outputs to Query Monitor or to the browser console.
+### [Query Monitor: Checking Variable](https://wordpress.org/plugins/query-monitor-extension-checking-variables/)
 
- * [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
+Check the value of variables in your code. Outputs to Query Monitor or to the browser console.
 
-   This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
+### [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
+
+This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
 
 ## Missing any?
 
