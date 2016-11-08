@@ -1,8 +1,10 @@
 Query Monitor includes a file called `db.php` in the `wp-content` directory of the plugin. When the plugin is activated, this file gets symlinked to the `WP_CONTENT_DIR` directory. When in place, this file allows Query Monitor to do a few clever things such as logging the query result and full stack trace for all database queries.
 
-Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation, but you won't see some of the extended information (such as the query result and component) that makes Query Monitor much more useful.
+## When Query Monitor is unable to symlink its `db.php` file into place
 
-You can manually create the symlink by running the following command:
+Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation, but you won't see extended information that makes Query Monitor much more useful.
+
+You can manually create the symlink by running the following command on the command line:
 
 Linux / OS X:
 
@@ -14,6 +16,6 @@ Windows (requires administrator privileges):
 
 Alternatively, you can relax the file permissions on the `WP_CONTENT_DIR` directory and then de-activate and re-activate the plugin and it'll attempt to create the symlink again.
 
-**Note**
+## When an existing `db.php` file is already in place
 
-db.php symlink will sometimes conflict with other plugins also using a db.php file (notably W3 Total Cache). **There is nothing that can be done at this time**. This a WordPress limitation due to the fact that the file must be called `db.php` and placed in `wp-content`, and only one can exist there.
+The `db.php` file will sometimes conflict with other plugins also using a `db.php` file (for example W3 Total Cache or HyperDB). **There is nothing that can be done at this time**. This a WordPress limitation due to the fact that the file must be called `db.php` and placed in `wp-content`, and only one can exist there.
