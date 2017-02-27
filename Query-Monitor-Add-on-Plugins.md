@@ -13,6 +13,7 @@ Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugi
 * [Post Types](https://wordpress.org/plugins/debug-bar-post-types/)
 * [Roles and Capabilities](https://wordpress.org/plugins/debug-bar-roles-and-capabilities/)
 * [Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/)
+* [Sidebars & Widgets](https://wordpress.org/plugins/debug-bar-sidebars-widgets/)
 * [Superglobals](https://wordpress.org/plugins/debug-bar-super-globals/)
 * [Taxonomies](https://wordpress.org/plugins/debug-bar-taxonomies/)
 * [Widgets](https://wordpress.org/plugins/debug-bar-widgets/)
