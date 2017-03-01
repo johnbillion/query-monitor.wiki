@@ -1,25 +1,5 @@
 ## Third-party plugins that extend Query Monitor
 
-### Debug Bar Add-ons
-
-Query Monitor transparently supports all [Debug Bar](https://wordpress.org/plugins/debug-bar/) add-on plugins. You can deactivate the core Debug Bar plugin, and Query Monitor will take over the display of any add-ons you have installed. There are add-on plugins available for:
-
-* [Cache Lookup](https://wordpress.org/plugins/debug-bar-cache-lookup/)
-* [Constants](https://wordpress.org/plugins/debug-bar-constants/)
-* [Cron](https://wordpress.org/plugins/debug-bar-cron/)
-* [ElasticPress](https://wordpress.org/plugins/debug-bar-elasticpress/)
-* [Media](https://wordpress.org/plugins/debug-media/)
-* [Post Meta](https://wordpress.org/plugins/tdd-debug-bar-post-meta/)
-* [Post Types](https://wordpress.org/plugins/debug-bar-post-types/)
-* [Roles and Capabilities](https://wordpress.org/plugins/debug-bar-roles-and-capabilities/)
-* [Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/)
-* [Sidebars & Widgets](https://wordpress.org/plugins/debug-bar-sidebars-widgets/)
-* [Superglobals](https://wordpress.org/plugins/debug-bar-super-globals/)
-* [Taxonomies](https://wordpress.org/plugins/debug-bar-taxonomies/)
-* [Widgets](https://wordpress.org/plugins/debug-bar-widgets/)
-* [WooCommerce](https://wordpress.org/plugins/woocommerce-debug-bar/)
-* [Debug Bar Extender](https://wordpress.org/plugins/debug-bar-extender/)
-
 ### [Query Monitor Extend](https://github.com/crstauf/query-monitor-extend)
 
 Lists conditionals for WooCommerce, plus many core constants and paths.
@@ -43,6 +23,26 @@ Check the value of variables in your code. Outputs to Query Monitor or to the br
 ### [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
 
 This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
+
+## Debug Bar Add-ons
+
+Query Monitor also supports all [Debug Bar](https://wordpress.org/plugins/debug-bar/) add-on plugins. You can deactivate the core Debug Bar plugin, and Query Monitor will take over the display of any add-ons you have installed. There are add-on plugins available for:
+
+* [Cache Lookup](https://wordpress.org/plugins/debug-bar-cache-lookup/)
+* [Constants](https://wordpress.org/plugins/debug-bar-constants/)
+* [Cron](https://wordpress.org/plugins/debug-bar-cron/)
+* [ElasticPress](https://wordpress.org/plugins/debug-bar-elasticpress/)
+* [Media](https://wordpress.org/plugins/debug-media/)
+* [Post Meta](https://wordpress.org/plugins/tdd-debug-bar-post-meta/)
+* [Post Types](https://wordpress.org/plugins/debug-bar-post-types/)
+* [Roles and Capabilities](https://wordpress.org/plugins/debug-bar-roles-and-capabilities/)
+* [Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/)
+* [Sidebars & Widgets](https://wordpress.org/plugins/debug-bar-sidebars-widgets/)
+* [Superglobals](https://wordpress.org/plugins/debug-bar-super-globals/)
+* [Taxonomies](https://wordpress.org/plugins/debug-bar-taxonomies/)
+* [Widgets](https://wordpress.org/plugins/debug-bar-widgets/)
+* [WooCommerce](https://wordpress.org/plugins/woocommerce-debug-bar/)
+* [Debug Bar Extender](https://wordpress.org/plugins/debug-bar-extender/)
 
 ## Missing any?
 
