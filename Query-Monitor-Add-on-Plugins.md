@@ -33,6 +33,7 @@ Query Monitor also supports all [Debug Bar](https://wordpress.org/plugins/debug-
 * [Cron](https://wordpress.org/plugins/debug-bar-cron/)
 * [ElasticPress](https://wordpress.org/plugins/debug-bar-elasticpress/)
 * [Media](https://wordpress.org/plugins/debug-media/)
+* [Plugin Activation](https://wordpress.org/plugins/debug-bar-plugin-activation/)
 * [Post Meta](https://wordpress.org/plugins/tdd-debug-bar-post-meta/)
 * [Post Types](https://wordpress.org/plugins/debug-bar-post-types/)
 * [Roles and Capabilities](https://wordpress.org/plugins/debug-bar-roles-and-capabilities/)
