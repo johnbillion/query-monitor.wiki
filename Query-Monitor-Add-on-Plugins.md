@@ -26,7 +26,7 @@ Shows Memcache stats in Query Monitor.
 
 ### [Query Monitor GiveWP Conditionals](https://github.com/tw2113/QueryMonitor-GiveWP)
 
-Add GiveWP conditionals to Query Monitor.
+Add [Give](https://wordpress.org/plugins/give/) conditionals to Query Monitor.
 
 ### [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
 
