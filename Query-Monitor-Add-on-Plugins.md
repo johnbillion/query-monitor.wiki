@@ -20,6 +20,10 @@ Adds bbPress & BuddyPress functions to the Conditionals panel.
 
 Check the value of variables in your code. Outputs to Query Monitor or to the browser console.
 
+### [Query Monitor: Memcache Stats](https://github.com/Automattic/qm-memcache-stats)
+
+Shows Memcache stats in Query Monitor.
+
 ### [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
 
 This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
