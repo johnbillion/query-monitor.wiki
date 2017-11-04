@@ -24,6 +24,10 @@ Check the value of variables in your code. Outputs to Query Monitor or to the br
 
 Shows Memcache stats in Query Monitor.
 
+### [Query Monitor GiveWP Conditionals](https://github.com/tw2113/QueryMonitor-GiveWP)
+
+Add GiveWP conditionals to Query Monitor.
+
 ### [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
 
 This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
