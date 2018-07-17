@@ -18,4 +18,10 @@ Alternatively, you can relax the file permissions on the `WP_CONTENT_DIR` direct
 
 ## When an existing `db.php` file is already in place
 
-The `db.php` file will sometimes conflict with other plugins also using a `db.php` file (for example W3 Total Cache or HyperDB). **There is nothing that can be done at this time**. This a WordPress limitation due to the fact that the file must be called `db.php` and placed in `wp-content`, and only one can exist there.
+The `db.php` file will sometimes conflict with another plugin that also uses a `db.php` file. Such plugins include:
+
+* W3 Total Cache
+* LudicrousDB
+* HyperDB
+
+**There is nothing that can be done at this time**. This a WordPress core limitation due to the fact that the file must be called `db.php` and placed in the `wp-content` directory, and only one can exist there.
