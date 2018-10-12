@@ -39,7 +39,9 @@ Query Monitor also supports all [Debug Bar](https://wordpress.org/plugins/debug-
 * [Cache Lookup](https://wordpress.org/plugins/debug-bar-cache-lookup/)
 * [Constants](https://wordpress.org/plugins/debug-bar-constants/)
 * [Cron](https://wordpress.org/plugins/debug-bar-cron/)
+* [Debug Bar Extender](https://wordpress.org/plugins/debug-bar-extender/)
 * [ElasticPress](https://wordpress.org/plugins/debug-bar-elasticpress/)
+* [Jetpack (built-in)](https://jetpack.me/)
 * [Media](https://wordpress.org/plugins/debug-media/)
 * [Plugin Activation](https://wordpress.org/plugins/debug-bar-plugin-activation/)
 * [Post Meta](https://wordpress.org/plugins/tdd-debug-bar-post-meta/)
@@ -51,7 +53,6 @@ Query Monitor also supports all [Debug Bar](https://wordpress.org/plugins/debug-
 * [Taxonomies](https://wordpress.org/plugins/debug-bar-taxonomies/)
 * [Widgets](https://wordpress.org/plugins/debug-bar-widgets/)
 * [WooCommerce](https://wordpress.org/plugins/woocommerce-debug-bar/)
-* [Debug Bar Extender](https://wordpress.org/plugins/debug-bar-extender/)
 
 ## Missing any?
 
