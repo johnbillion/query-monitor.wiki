@@ -1,0 +1,1 @@
+Query Monitor - The Developer Tools Panel for WordPress
