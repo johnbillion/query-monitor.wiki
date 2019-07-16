@@ -19,8 +19,6 @@ Click the top of the menu to open the `Overview` panel, or click any menu item t
 
 Initially you'll probably be most interested in the `Queries` panel, which shows all of the database queries that were performed during the page load, and allows you to filter and sort them and determine which component was responsible for each query.
 
-Despite its name, Query Monitor includes a large amount of functionality unrelated to database queries. For example, in the `Request` panel you can see information about rewrite rules and query variables; in the `Template` panel you can see information about the theme template hierarchy and template parts; and in the `Scripts` and `Styles` panels you can see information about the JavaScript and CSS dependencies on the page.
-
 # Debugging a Slow Site
 
 So your site is slow and you've decided to install Query Monitor in order to identify the cause. There are a few panels that you should look at first.
@@ -44,3 +42,9 @@ The `PHP Errors` panel will appear only if some code that executed during the lo
 Code that triggers a `Warning` means the code is not operating as expected, and may be causing broken behaviour on your site and can contribute to an increase in the time that your site takes to load because each error needs to be logged by your server.
 
 Code that triggers a `Notice` is less critical but should still be investigated as it can be indicative of poorly written code. Notices may or may not be logged by your server depending on its configuration, so they may or may not be slowing down your site.
+
+# Everything Else
+
+Despite its name, Query Monitor includes a large amount of functionality unrelated to database queries. For example, in the `Request` panel you can see information about rewrite rules and query variables; in the `Template` panel you can see information about the theme template hierarchy and template parts; and in the `Scripts` and `Styles` panels you can see information about the JavaScript and CSS dependencies on the page.
+
+Click through each of the panels and hopefully you'll find something interesting!
