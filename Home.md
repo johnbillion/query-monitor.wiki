@@ -1,4 +1,4 @@
-Welcome to the Query Monitor wiki! See the links on the right hand side for information about using Query Monitor.
+Welcome to the Query Monitor wiki! See [How to Use Query Monitor](https://github.com/johnbillion/query-monitor/wiki/How-to-use) to get started, and see the links on the right hand side for more information about using Query Monitor.
 
 In addition, see the [Query Monitor blog](https://querymonitor.com/blog/) for more details about specific features:
 
