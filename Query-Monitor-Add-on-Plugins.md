@@ -41,6 +41,7 @@ Query Monitor also supports all [Debug Bar](https://wordpress.org/plugins/debug-
 * [Cron](https://wordpress.org/plugins/debug-bar-cron/)
 * [Debug Bar Extender](https://wordpress.org/plugins/debug-bar-extender/)
 * [ElasticPress](https://wordpress.org/plugins/debug-bar-elasticpress/)
+* [Elementor](https://github.com/pcfreak30/debug-bar-elementor)
 * [Jetpack (built-in)](https://jetpack.me/)
 * [Log Viewer](https://wordpress.org/plugins/log-viewer/)
 * [Media](https://wordpress.org/plugins/debug-media/)
