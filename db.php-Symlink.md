@@ -4,9 +4,17 @@ Query Monitor includes a file called `db.php` in the `wp-content` directory of t
 
 Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation, but you won't see extended information that makes Query Monitor much more useful.
 
-In this situation you can manually create the symlink using one of the methods below.
+In this situation you can create the symlink using one of the methods below.
+
+### Using WP-CLI
+
+Query Monitor (version 3.6 and above) includes a [WP-CLI](https://wp-cli.org/) command for putting the symlink into place:
+
+`wp qm enable`
 
 ### Using the command line
+
+If you don't have access to WP-CLI, you can run a command to create the symlink manually:
 
 Linux / OS X:
 
