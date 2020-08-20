@@ -6,7 +6,7 @@ Install and activate Query Monitor as you would any other WordPress plugin. You 
 
 While you're logged in as an Administrator you'll see a new menu item in the admin toolbar menu:
 
-![Admin Toolbar Menu](https://github.com/johnbillion/query-monitor/raw/develop/assets-wp-repo/screenshot-1.png)
+![Admin Toolbar Menu](https://github.com/johnbillion/query-monitor/raw/develop/.wordpress-org/screenshot-1.png)
 
 The numbers at the top show, in order:
 
@@ -30,7 +30,7 @@ The `Queries -> Queries by Component` panel shows you aggregate information abou
 This panel is sorted by the total time taken for all the queries executed by each component. A plugin that performs a high number of queries, or performs queries that are slow, will contribute to the time that your site takes to load.
 
 ![Aggregate Database Queries by Component
-](https://github.com/johnbillion/query-monitor/raw/develop/assets-wp-repo/screenshot-2.png)
+](https://github.com/johnbillion/query-monitor/raw/develop/.wordpress-org/screenshot-2.png)
 
 ## 2. HTTP API Calls
 
@@ -38,7 +38,7 @@ The `HTTP API Calls` panel shows you information about the server-side HTTP requ
 
 If a plugin or theme regularly triggers an HTTP API call during the loading of a page, this will cause it to increase the time that your site takes to load.
 
-![HTTP API Requests](https://github.com/johnbillion/query-monitor/raw/develop/assets-wp-repo/screenshot-6.png)
+![HTTP API Requests](https://github.com/johnbillion/query-monitor/raw/develop/.wordpress-org/screenshot-6.png)
 
 ## 3. PHP Errors
 
