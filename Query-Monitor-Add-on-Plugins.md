@@ -1,36 +1,19 @@
 ## Third-party plugins that extend Query Monitor
 
-### [Query Monitor Extend](https://github.com/crstauf/query-monitor-extend)
-
-Lists conditionals for WooCommerce, plus many core constants and paths.
-
-### [Query Monitor: Included Files](https://github.com/khromov/wp-query-monitor-included-files)
-
-Shows the included files for each page load, along with their component and file size.
-
-### [Query Monitor: Sage Template](https://github.com/khromov/wp-query-monitor-sage-template)
-
-Shows the active [Sage](https://roots.io/sage/) template in use.
-
-### [Query Monitor bbPress & BuddyPress Conditionals](https://wordpress.org/plugins/query-monitor-bbpress-buddypress-conditionals/)
-
-Adds bbPress & BuddyPress functions to the Conditionals panel.
-
-### [Query Monitor: Checking Variable](https://wordpress.org/plugins/query-monitor-extension-checking-variables/)
-
-Check the value of variables in your code. Outputs to Query Monitor or to the browser console.
-
-### [Query Monitor: Memcache Stats](https://github.com/Automattic/qm-memcache-stats)
-
-Shows Memcache stats in Query Monitor.
-
-### [Query Monitor GiveWP Conditionals](https://github.com/tw2113/QueryMonitor-GiveWP)
-
-Add [Give](https://wordpress.org/plugins/give/) conditionals to Query Monitor.
-
-### [Query Monitor Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)
-
-This extension will add profiling framegraphs to Query Monitor via the [forp](http://anthonyterrien.com/forp/) PHP extension.
+* [Query Monitor Extend](https://github.com/crstauf/query-monitor-extend)  
+Lists conditionals for WooCommerce, plus many core constants and paths
+* [Included Files](https://github.com/khromov/wp-query-monitor-included-files)  
+Shows the included files for each page load, along with their component and file size
+* [Sage Template](https://github.com/khromov/wp-query-monitor-sage-template)  
+Shows the active Roots Sage template in use
+* [bbPress & BuddyPress Conditionals](https://wordpress.org/plugins/query-monitor-bbpress-buddypress-conditionals/)  
+Adds bbPress & BuddyPress functions to the Conditionals panel
+* [Memcache Stats](https://github.com/Automattic/qm-memcache-stats)  
+Shows Memcache stats
+* [GiveWP Conditionals](https://github.com/tw2113/QueryMonitor-GiveWP)  
+Adds [Give](https://wordpress.org/plugins/give/) functions to the Conditionals pabel
+* [Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)  
+Adds profiling framegraphs via the [forp](http://anthonyterrien.com/forp/) PHP extension
 
 ## Debug Bar Add-ons
 
