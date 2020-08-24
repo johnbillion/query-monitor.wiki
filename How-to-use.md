@@ -10,9 +10,9 @@ While you're logged in as an Administrator you'll see a new menu item in the adm
 
 The numbers at the top show, in order:
 
-1. Page generation time
-2. Total memory usage
-3. Total time taken by SQL queries
+1. Page generation time (in seconds)
+2. Total memory usage (in kilobytes)
+3. Total time taken by SQL queries (in seconds)
 4. Total number of SQL queries
 
 Click the top of the menu to open the `Overview` panel, or click any menu item to open its corresponding panel.
