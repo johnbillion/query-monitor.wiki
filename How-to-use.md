@@ -48,8 +48,14 @@ Code that triggers a `Warning` means the code is not operating as expected, and 
 
 Code that triggers a `Notice` is less critical but should still be investigated as it can be indicative of poorly written code. Notices may or may not be logged by your server depending on its configuration, so they may or may not be slowing down your site.
 
+## 4. Scripts and Styles
+
+If your site loads many JavaScript scripts or CSS styles, it won't necessarily slow down the page generation time on your server but it will slow down the page load time for your visitors.
+
+The `Scripts` or `Styles` panels will show you which files have been enqueued via the WordPress dependency system. If these panels show a large number of files, you should consider installing a plugin which minifies and combines them.
+
 # Everything Else
 
-Despite its name, Query Monitor includes a large amount of functionality unrelated to database queries. For example, in the `Request` panel you can see information about rewrite rules and query variables; in the `Template` panel you can see information about the theme template hierarchy and template parts; and in the `Scripts` and `Styles` panels you can see information about the JavaScript and CSS dependencies on the page.
+Despite its name, Query Monitor includes a large amount of functionality unrelated to database queries. For example, in the `Request` panel you can see information about rewrite rules and query variables; in the `Template` panel you can see information about the theme template hierarchy and template parts; and in the `Environment` panel you can see configuration settings and information about your server.
 
 Click through each of the panels and hopefully you'll find something interesting!
