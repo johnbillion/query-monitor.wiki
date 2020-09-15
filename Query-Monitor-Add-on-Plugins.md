@@ -14,6 +14,8 @@ Shows Memcache stats
 Adds [Give](https://wordpress.org/plugins/give/) functions to the Conditionals pabel
 * [Flamegraph](https://github.com/humanmade/query-monitor-flamegraph)  
 Adds profiling framegraphs via the [forp](http://anthonyterrien.com/forp/) PHP extension
+* [Twig Profile](https://github.com/NielsdeBlaauw/query-monitor-twig-profile/)  
+Displays Twig profiler output. Automatically works with Timber
 
 ## Debug Bar Add-ons
 
