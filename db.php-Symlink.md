@@ -10,7 +10,9 @@ In this situation you can create the symlink manually using one of the methods b
 
 Query Monitor (version 3.6 and above) includes a [WP-CLI](https://wp-cli.org/) command for putting the symlink into place:
 
-`wp qm enable`
+```
+wp qm enable
+```
 
 ### Using the command line
 
@@ -18,15 +20,19 @@ If you don't have access to WP-CLI you can run a command to create the symlink m
 
 Linux / OS X:
 
-`ln -s /path/to/wordpress/wp-content/plugins/query-monitor/wp-content/db.php /path/to/wordpress/wp-content/db.php`
+```
+ln -s /path/to/wordpress/wp-content/plugins/query-monitor/wp-content/db.php /path/to/wordpress/wp-content/db.php
+```
 
 Windows (requires administrator privileges):
 
-`mklink C:\path\to\wordpress\wp-content\db.php C:\path\to\wordpress\wp-content\plugins\query-monitor\wp-content\db.php`
+```
+mklink C:\path\to\wordpress\wp-content\db.php C:\path\to\wordpress\wp-content\plugins\query-monitor\wp-content\db.php
+```
 
 ### Relaxing the file permissions
 
-Relax the file permissions on the `WP_CONTENT_DIR` directory and then de-activate and re-activate Query Monitor and it'll attempt to create the symlink again.
+Relax the file permissions on the `wp-content` directory and then de-activate and re-activate Query Monitor and it'll attempt to create the symlink again.
 
 ### Via your hosting control panel
 
@@ -40,4 +46,4 @@ The `db.php` file will sometimes conflict with another plugin that also uses a `
 * LudicrousDB
 * HyperDB
 
-**There is nothing that can be done at this time**. This a WordPress core limitation due to the fact that the dropin plugin file must be called `db.php` and placed in the `wp-content` directory, and only one can exist there.
+**There is nothing that can be done about this**. This a WordPress core limitation due to the fact that the dropin plugin file must be called `db.php` and placed in the `wp-content` directory, and only one can exist there.
