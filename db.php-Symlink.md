@@ -38,7 +38,7 @@ Relax the file permissions on the `wp-content` directory and then de-activate an
 
 If you're unable to do any of the above, or your host prevents the creation of symlinks via PHP, you should be able to use your web hosting control panel (such as Plesk or cPanel) to create the symlink. Contact your web host if you're unsure.
 
-## When an existing `db.php` file is already in place
+## When an existing db.php file is already in place
 
 The `db.php` file will sometimes conflict with another plugin that also uses a `db.php` file. Such plugins include:
 
