@@ -18,7 +18,7 @@ wp qm enable
 
 If you don't have access to WP-CLI you can run a command to create the symlink manually:
 
-Linux / OS X:
+macOS / Linux:
 
 ```
 ln -s /path/to/wordpress/wp-content/plugins/query-monitor/wp-content/db.php /path/to/wordpress/wp-content/db.php
