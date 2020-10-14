@@ -1,10 +1,10 @@
-Query Monitor includes a file named `db.php` which, when the plugin gets activated, gets symlinked into the `WP_CONTENT_DIR` directory. This is in addition to the main plugin file and it's called a WordPress dropin plugin. It allows Query Monitor to do a few clever things such as logging the query result and full stack trace for all database queries.
+In addition to the main plugin file, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This file is called a WordPress dropin plugin and it allows Query Monitor to do a few clever things such as logging the query result and full stack trace for all database queries.
 
 ## When Query Monitor is unable to symlink its `db.php` file into place
 
-Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation, but you won't see extended information that makes Query Monitor much more useful.
+Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation but you won't see extended information that makes Query Monitor _much_ more useful.
 
-In this situation you can create the symlink using one of the methods below.
+In this situation you can create the symlink manually using one of the methods below.
 
 ### Using WP-CLI
 
@@ -14,7 +14,7 @@ Query Monitor (version 3.6 and above) includes a [WP-CLI](https://wp-cli.org/) c
 
 ### Using the command line
 
-If you don't have access to WP-CLI, you can run a command to create the symlink manually:
+If you don't have access to WP-CLI you can run a command to create the symlink manually:
 
 Linux / OS X:
 
@@ -40,4 +40,4 @@ The `db.php` file will sometimes conflict with another plugin that also uses a `
 * LudicrousDB
 * HyperDB
 
-**There is nothing that can be done at this time**. This a WordPress core limitation due to the fact that the file must be called `db.php` and placed in the `wp-content` directory, and only one can exist there.
+**There is nothing that can be done at this time**. This a WordPress core limitation due to the fact that the dropin plugin file must be called `db.php` and placed in the `wp-content` directory, and only one can exist there.
