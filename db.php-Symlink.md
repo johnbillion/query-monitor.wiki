@@ -4,7 +4,7 @@ In addition to the main plugin file, Query Monitor includes a file named `db.php
 
 Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation but you won't see extended information that makes Query Monitor _much_ more useful.
 
-The `QM_DB_SYMLINK` constant is also available (since version 3.6.7) for disabling the creation of this symlink upon activation.
+The `QM_DB_SYMLINK` constant is also available (since version 3.6.7) for disabling the creation of this symlink upon activation. If this constant is set to boolean `false`, for example in your wp-config.php file, then the symlink won't be created.
 
 In this situation you can create the symlink manually using one of the methods below.
 
