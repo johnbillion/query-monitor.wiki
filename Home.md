@@ -2,7 +2,8 @@ Welcome to the Query Monitor wiki!
 
 * The [How to Use Query Monitor](https://github.com/johnbillion/query-monitor/wiki/How-to-use) guide shows you how to get started
 * The [Add-on Plugins](https://github.com/johnbillion/query-monitor/wiki/Query-Monitor-Add-on-Plugins) page lists the many add-ons available
-* The [Privacy Statement](https://github.com/johnbillion/query-monitor/wiki/Privacy-Statement) explains how Query Monitor handles your data
+* The [[Privacy Statement]] explains how Query Monitor handles your data
+* The [[Configuration Constants]] page lists some advanced configuration options
 
 In addition, see the [Query Monitor blog](https://querymonitor.com/blog/) for more details about specific features:
 
