@@ -7,6 +7,7 @@ Welcome to the Query Monitor wiki!
 
 In addition, see the [Query Monitor blog](https://querymonitor.com/blog/) for more details about specific features:
 
+* [Debugging WordPress REST API requests](https://querymonitor.com/blog/2021/05/debugging-wordpress-rest-api-requests/)
 * [Debugging WordPress Template Part Loading](https://querymonitor.com/blog/2019/07/debugging-wordpress-template-part-loading/)
 * [Clickable Stack Traces and Function Names](https://querymonitor.com/blog/2019/02/clickable-stack-traces-and-function-names-in-query-monitor/)
 * [Related Hooks with Filters or Actions Attached
