@@ -1,10 +1,17 @@
-In addition to the main plugin file, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This file is called a WordPress dropin plugin and it allows Query Monitor to do a few clever things such as logging the query result and full stack trace for all database queries.
+In addition to the main plugin file, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This file is a WordPress dropin plugin and it allows Query Monitor to provide extended functionality such as logging the query result and full stack trace for all database queries.
 
 ## When Query Monitor is unable to symlink its db.php file into place
 
-Occasionally PHP won't have the correct permissions to put this symlink in place. Query Monitor will still work fine in this situation but you won't see extended information that makes Query Monitor _much_ more useful.
+Occasionally PHP won't be able to put this symlink in place. Some common causes are:
 
-The `QM_DB_SYMLINK` constant is also available (since version 3.6.7) for disabling the creation of this symlink upon activation. If this constant is set to boolean `false`, for example in your `wp-config.php` file, then the symlink won't be created.
+* The file permissions of the `wp-content` directory means it isn't writable by PHP
+* Another `wp-content/db.php` file is already in place
+* The filesystem is read-only
+* The files for the site have been copied from elsewhere (eg. during a move from one hosting provider to another) and the existing symlink no longer points to a valid location
+* Files have been moved by XAMPP (or similar) and the symlink failed to copy
+* The `QM_DB_SYMLINK` constant is set to `false`, for example in your `wp-config.php` file, preventing the symlink from being created
+
+**Query Monitor will still work fine in this situation** but you won't see extended information that makes Query Monitor much more useful.
 
 In this situation you can create the symlink manually using one of the methods below.
 
