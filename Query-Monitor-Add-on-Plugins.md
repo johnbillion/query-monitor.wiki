@@ -16,7 +16,7 @@ Adds [Give](https://wordpress.org/plugins/give/) functions to the Conditionals p
 Adds profiling framegraphs via the [forp](http://anthonyterrien.com/forp/) PHP extension
 * [Twig Profile](https://github.com/NielsdeBlaauw/query-monitor-twig-profile/)  
 Displays Twig profiler output. Automatically works with Timber
-* [Redis Object Cache](https://wordpress.org/plugins/redis-cache/) and [Object Cache Pro](https://objectcache.pro/)  
+* [Redis Object Cache](https://wordpress.org/plugins/redis-cache/) and [Object Cache Pro](https://objectcache.pro/?ref=qm)  
 Provide detailed information about the Redis connection and cache usage
 
 ## Debug Bar Add-ons
