@@ -17,7 +17,9 @@ Adds profiling framegraphs via the [forp](http://anthonyterrien.com/forp/) PHP e
 * [Twig Profile](https://github.com/NielsdeBlaauw/query-monitor-twig-profile/)  
 Displays Twig profiler output. Automatically works with Timber
 * [Redis Object Cache](https://wordpress.org/plugins/redis-cache/) and [Object Cache Pro](https://objectcache.pro/?ref=qm)  
-Provide detailed information about the Redis connection and cache usage
+Provides detailed information about the Redis connection and cache usage
+* [Underpin Debug Extension](https://github.com/Underpin-WP/debug-bar-extension)  
+Routes [Underpin](https://github.com/Underpin-WP/underpin) logs to Query Monitor
 
 ## Debug Bar Add-ons
 
