@@ -20,6 +20,8 @@ Displays Twig profiler output. Automatically works with Timber
 Provides detailed information about the Redis connection and cache usage
 * [Underpin Debug Extension](https://github.com/Underpin-WP/debug-bar-extension)  
 Routes [Underpin](https://github.com/Underpin-WP/underpin) logs to Query Monitor
+* [Yoast Test Helper](https://wordpress.org/plugins/yoast-test-helper/)  
+Adds a panel for debugging Yoast SEO metadata and options
 
 ## Debug Bar Add-ons
 
