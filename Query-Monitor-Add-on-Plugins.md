@@ -22,6 +22,8 @@ Provides detailed information about the Redis connection and cache usage
 Routes [Underpin](https://github.com/Underpin-WP/underpin) logs to Query Monitor
 * [Yoast Test Helper](https://wordpress.org/plugins/yoast-test-helper/)  
 Adds a panel for debugging Yoast SEO metadata and options
+* [Chargebee WordPress SDK](https://github.com/globalis-ms/chargebee-php-sdk-wp)  
+Integrates with Query Monitor when using the Chargebee API
 
 ## Debug Bar Add-ons
 
