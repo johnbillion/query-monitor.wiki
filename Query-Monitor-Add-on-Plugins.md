@@ -44,6 +44,7 @@ Query Monitor also supports all [Debug Bar](https://wordpress.org/plugins/debug-
 * [Roles and Capabilities](https://wordpress.org/plugins/debug-bar-roles-and-capabilities/)
 * [Shortcodes](https://wordpress.org/plugins/debug-bar-shortcodes/)
 * [Sidebars & Widgets](https://wordpress.org/plugins/debug-bar-sidebars-widgets/)
+* [Slow Actions](https://wordpress.org/plugins/debug-bar-slow-actions/)
 * [Superglobals](https://wordpress.org/plugins/debug-bar-super-globals/)
 * [Taxonomies](https://wordpress.org/plugins/debug-bar-taxonomies/)
 * [Widgets](https://wordpress.org/plugins/debug-bar-widgets/)
