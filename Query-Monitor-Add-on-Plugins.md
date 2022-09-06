@@ -24,6 +24,8 @@ Routes [Underpin](https://github.com/Underpin-WP/underpin) logs to Query Monitor
 Adds a panel for debugging Yoast SEO metadata and options
 * [Chargebee WordPress SDK](https://github.com/globalis-ms/chargebee-php-sdk-wp)  
 Integrates with Query Monitor when using the Chargebee API
+* [Fluent Query Logger](https://wordpress.org/plugins/fluent-query-logger/)  
+Log Database Queries and analyze plugin database performance
 
 ## Debug Bar Add-ons
 
