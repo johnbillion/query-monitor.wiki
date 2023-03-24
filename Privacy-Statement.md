@@ -4,6 +4,6 @@ Query Monitor implements an optional browser cookie that allows a user to view Q
 
 Query Monitor implements an optional browser cookie that allows a user to specify which text editor they use so that Query Monitor can display links that open in the chosen editor. This cookie includes no sensitive data. The name of the cookie is `wp-query_monitor_editor_{COOKIEHASH}` where `{COOKIEHASH}` is the value of the `COOKIEHASH` constant on your site.
 
-Query Monitor stores some user preferences in the browser's Local Storage. It stores the ID of the most recently accessed panel, its dimensions and position, values for table column filters, and the dark/light mode preference. This data is stored using the browser's `localStorage` API, which does not get sent with HTTP requests, and it does not contain any personally identifiable information.
+Query Monitor stores some user preferences in the browser's Local Storage and Session Storage. It stores the ID of the most recently accessed panel, its dimensions and position, values for table column filters, and the dark/light mode preference. These data are stored using the browser's `localStorage` and `sessionStorage` APIs, which do not get sent with HTTP requests, and do not contain any personally identifiable information.
 
 Please note that in a future version of Query Monitor, opt-in features may be introduced which allow a user to choose to persistently store data and/or send data to a third party service. Such features will only ever be opt-in.
