@@ -1,6 +1,6 @@
-In addition to the main plugin files, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This file is a WordPress dropin plugin and it allows Query Monitor to provide extended functionality such as logging the query result and full stack trace for all database queries.
+In addition to the main plugin files, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This special file is a WordPress dropin plugin and it allows Query Monitor to provide extended functionality such as the result count, full stack trace, and error detection for all database queries.
 
-Occasionally PHP won't be able to put this symlink in place. Some common causes are:
+Occasionally the PHP process won't be able to put this symlink in place. Some common causes are:
 
 * The file permissions of the `wp-content` directory means it isn't writable by PHP
 * Another `wp-content/db.php` file is already in place
