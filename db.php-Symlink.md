@@ -1,29 +1,30 @@
-In addition to the main plugin file, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This file is a WordPress dropin plugin and it allows Query Monitor to provide extended functionality such as logging the query result and full stack trace for all database queries.
-
-## When Query Monitor is unable to symlink its db.php file into place
+In addition to the main plugin files, Query Monitor includes a file named `db.php` which gets symlinked into your `wp-content` directory when the plugin is activated. This file is a WordPress dropin plugin and it allows Query Monitor to provide extended functionality such as logging the query result and full stack trace for all database queries.
 
 Occasionally PHP won't be able to put this symlink in place. Some common causes are:
 
 * The file permissions of the `wp-content` directory means it isn't writable by PHP
 * Another `wp-content/db.php` file is already in place
-* The filesystem is read-only
-* The files for the site have been copied from elsewhere (eg. during a move from one hosting provider to another) and the existing symlink no longer points to a valid location
-* Files have been moved by XAMPP (or similar) and the symlink failed to copy
-* The `QM_DB_SYMLINK` constant is set to `false`, for example in your `wp-config.php` file, preventing the symlink from being created
+* Files for the site were copied from elsewhere (eg. during a migration from another hosting provider) and the existing symlink no longer points to a valid location
+
+## When Query Monitor is unable to symlink its db.php file into place
 
 **Query Monitor will still work fine in this situation** but you won't see extended information that makes Query Monitor much more useful.
 
 In this situation you can create the symlink manually using one of the methods below.
 
-### Using WP-CLI
+### Relax the file permissions
 
-Query Monitor (version 3.6 and above) includes a [WP-CLI](https://wp-cli.org/) command for putting the symlink into place:
+Relax the file permissions on the `wp-content` directory so it's writable by the PHP process, then de-activate and re-activate Query Monitor and it'll attempt to create the symlink again.
+
+### Use WP-CLI
+
+Query Monitor includes a [WP-CLI](https://wp-cli.org/) command for putting the symlink into place:
 
 ```
 wp qm enable
 ```
 
-### Using the command line
+### Use the command line
 
 If you don't have access to WP-CLI you can run a command to create the symlink manually:
 
@@ -39,13 +40,9 @@ Windows (requires administrator privileges):
 mklink C:\path\to\wordpress\wp-content\db.php C:\path\to\wordpress\wp-content\plugins\query-monitor\wp-content\db.php
 ```
 
-### Relaxing the file permissions
-
-Relax the file permissions on the `wp-content` directory and then de-activate and re-activate Query Monitor and it'll attempt to create the symlink again.
-
 ### Via your hosting control panel
 
-If you're unable to do any of the above, or your host prevents the creation of symlinks via PHP, you should be able to use your web hosting control panel (such as Plesk or cPanel) to create the symlink. Contact your web host if you're unsure.
+If you're unable to do any of the above you should be able to use your web hosting control panel (such as Plesk or cPanel) to create the symlink. Contact your web host if you're unsure.
 
 ## When an existing db.php file is already in place
 
