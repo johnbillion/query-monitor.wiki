@@ -1,1 +1,1 @@
-This page has moved to [Query Monitor Configuration Constants](https://querymonitor.com/docs/configuration-constants/).
+This page has moved to [Query Monitor Configuration Constants](https://querymonitor.com/help/configuration-constants/).
