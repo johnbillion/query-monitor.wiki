@@ -1,1 +1,1 @@
-This page has moved to [Query Monitor add-on plugins](https://querymonitor.com/help/add-on-plugins/).
+## This page has moved to [Query Monitor add-on plugins](https://querymonitor.com/help/add-on-plugins/).
