@@ -1,1 +1,1 @@
-This page has moved to [Query Monitor db.php symlink](https://querymonitor.com/help/db-php-symlink/).
+## This page has moved to [Query Monitor db.php symlink](https://querymonitor.com/help/db-php-symlink/).
