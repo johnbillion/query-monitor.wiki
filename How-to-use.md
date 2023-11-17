@@ -1,1 +1,1 @@
-This page has moved to [How to use Query Monitor](https://querymonitor.com/wordpress-debugging/how-to-use/).
+## This page has moved to [How to use Query Monitor](https://querymonitor.com/wordpress-debugging/how-to-use/).
