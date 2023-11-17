@@ -1,1 +1,1 @@
-This page has moved to [Query Monitor privacy statement](https://querymonitor.com/privacy/).
+## This page has moved to [Query Monitor privacy statement](https://querymonitor.com/privacy/).
